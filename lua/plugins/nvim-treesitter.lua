@@ -4,7 +4,7 @@ return {
   opts = {
     highlight = { enable = true },
     ensure_installed = {
-      "lua", "typescript", "typescript", "java",
+      "lua", "typescript", "java",
     },
   },
 }
